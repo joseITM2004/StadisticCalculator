@@ -1,0 +1,11 @@
+function TFrecuenciaS=crearFecuenciasS(dato)
+cats=categorical(dato)
+frecuencias=countcats(cats)
+frecuenciaAcumulado=zero(2,1,);
+for i=1:length(dato)
+    frecuenciaAcumulado(i) = sum(frecuencias(1:i));
+end
+fr;
+TFrecuenciaS = table(categories(cats)', frecuencias);
+end
+
